@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Manual de Usuario - Futura Doctora - Efectos Secundarios</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&amp;family=Roboto+Mono:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #f0f0f0;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            position: relative;
+            background-color: #F8FAFC; /* Slate 50 */
+            color: #1E293B; /* Slate 800 */
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        .bg-grid {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(to right, #E2E8F0 1px, transparent 1px),
+                linear-gradient(to bottom, #E2E8F0 1px, transparent 1px);
+            background-size: 40px 40px;
+            opacity: 0.4;
+            z-index: 0;
+        }
+        .content {
+            z-index: 10;
+            position: relative;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            padding: 60px;
+        }
+        .mono-font {
+            font-family: 'Roboto Mono', monospace;
+        }
+        .decorative-line {
+            height: 2px;
+            background-color: #F59E0B; /* Amber 500 for warning */
+            width: 100px;
+            margin-bottom: 2rem;
+        }
+        .technical-box {
+            border: 1px solid #CBD5E1;
+            background-color: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(4px);
+        }
+        .warning-stripe {
+            background: repeating-linear-gradient(
+                45deg,
+                #FEF3C7,
+                #FEF3C7 10px,
+                #FDE68A 10px,
+                #FDE68A 20px
+            );
+        }
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<!-- Background Grid -->
+<div class="bg-grid"></div>
+<!-- Decorative Top Right Elements -->
+<div class="absolute top-0 right-0 p-8 z-20">
+<div class="flex items-center space-x-2 text-slate-400 mono-font text-sm">
+<i class="fas fa-exclamation-triangle text-amber-500 text-xs"></i>
+<span>MONITOR: ACTIVO</span>
+<span class="mx-2">|</span>
+<span>ESTADO: ALTERADO</span>
+</div>
+<div class="mt-2 text-right">
+<span class="bg-amber-100 text-amber-800 px-3 py-1 text-xs mono-font rounded-sm border border-amber-200">SEC_REF: SIDE-EFFECTS-04</span>
+</div>
+</div>
+<!-- Decorative Bottom Left Elements -->
+<div class="absolute bottom-0 left-0 p-8 z-0">
+<i class="fas fa-brain text-slate-200 text-9xl opacity-20 transform rotate-12 translate-y-4 -translate-x-4"></i>
+</div>
+<!-- Main Content -->
+<div class="content">
+<!-- Header Section -->
+<header class="mt-4 mb-8">
+<div class="flex items-center space-x-3 mb-4">
+<div class="w-3 h-3 bg-amber-500 rounded-full"></div>
+<div class="w-3 h-3 bg-slate-300 rounded-full"></div>
+<div class="w-3 h-3 bg-slate-300 rounded-full"></div>
+<span class="text-slate-400 text-sm tracking-widest uppercase ml-4">Análisis de Impacto</span>
+</div>
+<div class="decorative-line"></div>
+<h1 class="text-5xl font-bold text-slate-800 tracking-tight leading-tight">
+                EFECTOS SECUNDARIOS <br/>
+<span class="text-amber-600">EN EL INGENIERO</span>
+</h1>
+</header>
+<!-- Main Warning Panel -->
+<div class="flex-1 flex items-center justify-center w-full px-10">
+<div class="technical-box w-full max-w-5xl shadow-xl rounded-sm overflow-hidden flex flex-row h-96">
+<!-- Left Warning Column -->
+<div class="w-1/4 bg-slate-50 border-r border-slate-200 flex flex-col items-center justify-center p-6 relative">
+<div class="absolute top-0 left-0 w-full h-4 warning-stripe opacity-50"></div>
+<div class="w-24 h-24 rounded-full bg-amber-100 flex items-center justify-center mb-6 border-4 border-white shadow-sm">
+<i class="fas fa-biohazard text-4xl text-amber-600"></i>
+</div>
+<h3 class="text-amber-700 font-bold text-lg uppercase tracking-wider text-center mb-2">Precaución</h3>
+<p class="text-xs text-slate-500 text-center mono-font px-4">
+                            Se han detectado alteraciones significativas en el sujeto de prueba "Ingeniero".
+                        </p>
+<div class="mt-8 w-full">
+<div class="flex justify-between text-xs text-slate-400 mb-1 mono-font">
+<span>Riesgo</span>
+<span>Alto</span>
+</div>
+<div class="w-full bg-slate-200 h-2 rounded-full overflow-hidden">
+<div class="bg-amber-500 h-full w-3/4"></div>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 w-full h-4 warning-stripe opacity-50"></div>
+</div>
+<!-- Right Content Column -->
+<div class="w-3/4 p-8 flex flex-col justify-center bg-white">
+<div class="grid grid-cols-3 gap-6 h-full">
+<!-- Effect 1 -->
+<div class="bg-slate-50 border border-slate-100 rounded p-5 flex flex-col items-center text-center hover:shadow-md transition-shadow duration-300 group">
+<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-4 group-hover:bg-blue-200 transition-colors">
+<i class="fas fa-lightbulb text-blue-600 text-xl"></i>
+</div>
+<h4 class="font-bold text-slate-700 mb-2">Creatividad</h4>
+<div class="w-8 h-1 bg-blue-500 mb-3 rounded-full"></div>
+<p class="text-sm text-slate-600 leading-relaxed">
+                                    Aumento exponencial de la capacidad creativa (+300%). Soluciones innovadoras generadas involuntariamente.
+                                </p>
+</div>
+<!-- Effect 2 -->
+<div class="bg-slate-50 border border-slate-100 rounded p-5 flex flex-col items-center text-center hover:shadow-md transition-shadow duration-300 group">
+<div class="w-12 h-12 bg-rose-100 rounded-full flex items-center justify-center mb-4 group-hover:bg-rose-200 transition-colors">
+<i class="fas fa-sync-alt text-rose-600 text-xl animate-[spin_10s_linear_infinite]"></i>
+</div>
+<h4 class="font-bold text-slate-700 mb-2">Pensamientos</h4>
+<div class="w-8 h-1 bg-rose-500 mb-3 rounded-full"></div>
+<p class="text-sm text-slate-600 leading-relaxed">
+                                    Bucle infinito de procesamiento en segundo plano. Ocupación de CPU mental: 99.9% constante.
+                                </p>
+</div>
+<!-- Effect 3 -->
+<div class="bg-slate-50 border border-slate-100 rounded p-5 flex flex-col items-center text-center hover:shadow-md transition-shadow duration-300 group">
+<div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mb-4 group-hover:bg-green-200 transition-colors">
+<i class="fas fa-rocket text-green-600 text-xl"></i>
+</div>
+<h4 class="font-bold text-slate-700 mb-2">Motivación</h4>
+<div class="w-8 h-1 bg-green-500 mb-3 rounded-full"></div>
+<p class="text-sm text-slate-600 leading-relaxed">
+                                    Niveles de energía y determinación extremos. Impulso irracional para alcanzar metas complejas.
+                                </p>
+</div>
+</div>
+<!-- Footer Note -->
+<div class="mt-6 pt-4 border-t border-slate-100 flex justify-between items-center">
+<div class="flex items-center text-xs text-slate-400 mono-font">
+<i class="fas fa-laptop-code mr-2"></i>
+<span>LOG_SYSTEM: OVERCLOCK_DETECTED</span>
+</div>
+<div class="text-xs text-amber-600 font-semibold bg-amber-50 px-2 py-1 rounded border border-amber-100">
+<i class="fas fa-check-circle mr-1"></i> Efectos Permanentes
+                            </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

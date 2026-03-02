@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Especificaciones Técnicas - Futura Doctora</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&amp;family=Roboto+Mono:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #f0f0f0;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            position: relative;
+            background-color: #F8FAFC; /* Slate 50 */
+            color: #1E293B; /* Slate 800 */
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        /* SVG Grid Background to replace CSS Gradients */
+        .bg-grid-svg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 0h40v40H0z' fill='none'/%3E%3Cpath d='M0 0h40v1H0zM0 0v40h1V0z' fill='%23E2E8F0' fill-opacity='0.4'/%3E%3C/svg%3E");
+            z-index: 0;
+        }
+        .content {
+            z-index: 10;
+            position: relative;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            padding: 40px 60px;
+        }
+        .mono-font {
+            font-family: 'Roboto Mono', monospace;
+        }
+        .tech-card {
+            background-color: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        .tech-card::before {
+            content: '';
+            position: absolute;
+            top: -1px;
+            left: -1px;
+            width: 10px;
+            height: 10px;
+            border-top: 2px solid #0EA5E9;
+            border-left: 2px solid #0EA5E9;
+        }
+        .tech-card::after {
+            content: '';
+            position: absolute;
+            bottom: -1px;
+            right: -1px;
+            width: 10px;
+            height: 10px;
+            border-bottom: 2px solid #0EA5E9;
+            border-right: 2px solid #0EA5E9;
+        }
+        .progress-bar-bg {
+            background-color: #E2E8F0;
+            height: 6px;
+            width: 100%;
+            border-radius: 2px;
+            overflow: hidden;
+        }
+        .progress-bar-fill {
+            height: 100%;
+            background-color: #0EA5E9;
+        }
+        .decorative-line-header {
+            height: 2px;
+            background-color: #0EA5E9;
+            width: 60px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<!-- Background -->
+<div class="bg-grid-svg"></div>
+<!-- Top Status Bar -->
+<div class="absolute top-0 right-0 p-8 z-20">
+<div class="flex items-center space-x-4 text-slate-400 mono-font text-xs">
+<div class="flex items-center">
+<i class="fas fa-server mr-2"></i>
+<span>MOD: SPECS_VIEW</span>
+</div>
+<span>|</span>
+<div class="flex items-center">
+<i class="fas fa-clock mr-2"></i>
+<span>UPTIME: INFINITE</span>
+</div>
+<span class="bg-sky-100 text-sky-700 px-2 py-1 rounded-sm">SYS_OK</span>
+</div>
+</div>
+<div class="content">
+<!-- Header -->
+<header class="mb-8">
+<div class="flex items-center space-x-2 mb-2">
+<span class="text-xs font-bold text-sky-600 tracking-widest uppercase bg-sky-50 px-2 py-1 border border-sky-100 rounded">Ficha Técnica 01</span>
+<span class="text-xs text-slate-400 mono-font">// CARGANDO DATOS...</span>
+</div>
+<h1 class="text-4xl font-bold text-slate-800 tracking-tight">
+                ESPECIFICACIONES <span class="font-light text-slate-500">DEL SISTEMA</span>
+</h1>
+<div class="decorative-line-header"></div>
+<p class="text-slate-600 max-w-2xl text-sm">
+                Análisis detallado de los componentes core del modelo "Futura Doctora". Los parámetros superan los estándares industriales convencionales.
+            </p>
+</header>
+<!-- Main Cards Container -->
+<div class="flex-1 grid grid-cols-3 gap-8 items-center">
+<!-- Spec Card 1: Intelligence -->
+<div class="tech-card p-6 h-full flex flex-col shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<div class="bg-blue-50 p-3 rounded-full">
+<i class="fas fa-brain text-2xl text-blue-600"></i>
+</div>
+<span class="mono-font text-xs text-slate-400 border border-slate-200 px-1">ID: CPU_01</span>
+</div>
+<h3 class="text-lg font-bold text-slate-800 mb-1">INTELIGENCIA ALTA</h3>
+<p class="text-xs text-sky-600 font-mono mb-4">LOGIC_LEVEL: MAXIMUM</p>
+<div class="flex-1">
+<p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        Procesador neural optimizado para diagnósticos complejos y retención masiva de datos médicos.
+                    </p>
+<!-- Visualization -->
+<div class="mt-auto">
+<div class="flex justify-between text-xs text-slate-500 mb-1 mono-font">
+<span>Capacidad</span>
+<span>99.9%</span>
+</div>
+<div class="progress-bar-bg">
+<div class="progress-bar-fill" style="width: 99.9%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Spec Card 2: Determination -->
+<div class="tech-card p-6 h-full flex flex-col shadow-sm transform scale-105 border-sky-200 z-10">
+<div class="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-sky-500 text-white text-[10px] px-3 py-1 rounded-full mono-font tracking-wide uppercase shadow-md">
+                    Core Component
+                </div>
+<div class="flex justify-between items-start mb-4">
+<div class="bg-indigo-50 p-3 rounded-full">
+<i class="fas fa-dna text-2xl text-indigo-600"></i>
+</div>
+<span class="mono-font text-xs text-slate-400 border border-slate-200 px-1">ID: CORE_02</span>
+</div>
+<h3 class="text-lg font-bold text-slate-800 mb-1">DETERMINACIÓN</h3>
+<p class="text-xs text-indigo-600 font-mono mb-4">RESILIENCE: UNBREAKABLE</p>
+<div class="flex-1">
+<p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        Estructura reforzada capaz de soportar guardias infinitas y presión académica extrema sin fisuras.
+                    </p>
+<!-- Visualization -->
+<div class="mt-auto grid grid-cols-4 gap-1 h-6">
+<div class="bg-indigo-500 rounded-sm opacity-60"></div>
+<div class="bg-indigo-500 rounded-sm opacity-80"></div>
+<div class="bg-indigo-500 rounded-sm"></div>
+<div class="bg-indigo-600 rounded-sm animate-pulse"></div>
+</div>
+<p class="text-[10px] text-right text-slate-400 mt-1 mono-font">STABILITY MONITORING</p>
+</div>
+</div>
+<!-- Spec Card 3: Smile (Danger) -->
+<div class="tech-card p-6 h-full flex flex-col shadow-sm border-rose-100 bg-rose-50/10">
+<div class="flex justify-between items-start mb-4">
+<div class="bg-rose-50 p-3 rounded-full">
+<i class="fas fa-biohazard text-2xl text-rose-500"></i>
+</div>
+<span class="mono-font text-xs text-slate-400 border border-slate-200 px-1">ID: HAZ_03</span>
+</div>
+<h3 class="text-lg font-bold text-slate-800 mb-1">SONRISA PELIGROSA</h3>
+<p class="text-xs text-rose-500 font-mono mb-4">WARNING: HIGH VOLTAGE</p>
+<div class="flex-1">
+<p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        Elemento de distracción táctica. Puede causar taquicardia ventricular en ingenieros desprevenidos.
+                    </p>
+<!-- Visualization -->
+<div class="mt-auto bg-white border border-rose-100 p-2 rounded flex items-center justify-center">
+<i class="fas fa-heartbeat text-rose-400 mr-2"></i>
+<span class="text-xs text-rose-600 mono-font font-bold">CRITICAL EFFECT</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer / Diagnostics -->
+<div class="mt-8 pt-4 border-t border-slate-200 flex justify-between items-end">
+<div class="text-xs text-slate-400 mono-font">
+<p>DIAGNOSTIC_RESULT: ALL SYSTEMS OPTIMAL</p>
+<p>LAST_CHECK: <span class="text-slate-600">NOW</span></p>
+</div>
+<div class="flex space-x-4">
+<div class="flex flex-col items-center">
+<div class="h-1 w-16 bg-slate-200 mb-1 overflow-hidden rounded-full">
+<div class="h-full bg-sky-400 w-3/4"></div>
+</div>
+<span class="text-[10px] text-slate-400 uppercase">Load</span>
+</div>
+<div class="flex flex-col items-center">
+<div class="h-1 w-16 bg-slate-200 mb-1 overflow-hidden rounded-full">
+<div class="h-full bg-green-400 w-full"></div>
+</div>
+<span class="text-[10px] text-slate-400 uppercase">Battery</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
